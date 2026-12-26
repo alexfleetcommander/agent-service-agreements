@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-service-agreements"
-version = "0.1.0"
+version = "0.1.2"
 description = "Machine-readable service contracts and quality verification for autonomous agent commerce — the agreements layer of the Agent Trust Stack"
 readme = "README.md"
 license = "Apache-2.0"
@@ -32,7 +32,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://vibeagentmaking.com"
-Repository = "https://github.com/vibeagentmaking/agent-service-agreements"
+Repository = "https://github.com/alexfleetcommander/agent-service-agreements"
 Whitepaper = "https://vibeagentmaking.com/whitepaper/service-agreements/"
 
 [project.optional-dependencies]
